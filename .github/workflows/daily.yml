@@ -1,10 +1,9 @@
-# Lịch đang TẮT: chờ lượt chạy tay đạt (WP1b bước 4) rồi mới bật.
 name: daily
 on:
-  # schedule:
-  #   - cron: '17 12 * * *' # 19:17 giờ Việt Nam — lượt chính
-  #   - cron: '47 13 * * *' # 20:47 — dự phòng, tự bỏ qua nếu hôm nay đã có danh sách
-  #   - cron: '23 3 * * 0'  # Chủ nhật 10:23 — kiểm link bộ bền vững
+  schedule:
+    - cron: '17 12 * * *' # 19:17 giờ Việt Nam — lượt chính
+    - cron: '47 13 * * *' # 20:47 — dự phòng, tự bỏ qua nếu hôm nay đã có danh sách
+    - cron: '23 3 * * 0'  # Chủ nhật 10:23 — kiểm link bộ bền vững
   workflow_dispatch:
     inputs:
       job:

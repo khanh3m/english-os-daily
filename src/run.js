@@ -15,7 +15,7 @@ export async function run({ cfg, client, dir, now = new Date(), force = false })
   const { list, report } = await buildList(cfg, client, now, history);
   const errors = validateList(list, cfg), status = errors.length ? 'rejected' : 'published';
   if (!errors.length) publish(dir, cfg, list, today);
-  const out = { status, date: today, startedAt: now.toISOString(), purged: pre.purged, warnings: check.warnings, errors, items: list.items.length, ...report, requests: client.stats };
+  const out = { status, trigger: process.env.GITHUB_EVENT_NAME ?? 'local', date: today, startedAt: now.toISOString(), purged: pre.purged, warnings: check.warnings, errors, items: list.items.length, ...report, requests: client.stats };
   mkdirSync(join(dir, 'reports'), { recursive: true });
   for (const f of readdirSync(join(dir, 'reports'))) if (/^\d{4}-\d\d-\d\dT.*\.json$/.test(f) && f.slice(0, 10) < addDays(today, -cfg.rules.keepDays)) rmSync(join(dir, 'reports', f));
   writeFileSync(join(dir, 'reports', `${now.toISOString().replace(/[:.]/g, '-')}.json`), JSON.stringify(out, null, 1) + '\n');

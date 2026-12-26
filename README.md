@@ -21,6 +21,7 @@ npm run build
 ```
 
 `npm run build` gọi các trang thật và ghi vào `out/` (đổi bằng `-- --out thư_mục`). `npm run links` kiểm toàn bộ link của bộ bền vững.
+`npm run ledger -- 2026-12-27 14` tổng kết 14 ngày chạy theo lịch.
 Sau proxy, thêm `NODE_OPTIONS=--use-env-proxy`.
 
 ## Cấu trúc
