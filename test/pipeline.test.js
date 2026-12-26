@@ -91,7 +91,7 @@ test('link chết bị bỏ, thay bằng bài khác; chỉ kiểm bài được 
   const n = net({ ...goodRoutes(), 'https://a.test/economy/1': { status: 404 }, 'https://e.test/audio/1': { status: 410 } });
   const { list, report } = await buildList(cfg, n.client, NOW);
   assert.ok(!list.items.some((i) => /a\.test\/economy\/1$|audio\/1$/.test(i.url))); assert.equal(list.items.filter((i) => i.topic === 'economy').length, 2);
-  assert.equal(list.items.filter((i) => i.kind === 'audio').length, 3); assert.deepEqual(report.deadLinks.find((x) => /economy/.test(x.url)).error, 'http');
+  assert.equal(list.items.filter((i) => i.kind === 'audio').length, 3); assert.deepEqual(report.deadLinks.find((x) => /economy/.test(x.url)).error, 'http 404');
   assert.ok(n.calls.filter((c) => c.url.startsWith('https://e.test/')).length <= 6);
 });
 test('một nguồn chết: vẫn có danh sách; mọi feed chết: dùng bộ bền vững', async (t) => {
@@ -139,8 +139,10 @@ test('cửa kiểm cuối bắt danh sách bị sửa', async () => {
   assert.ok(bad((i) => { i.words = 0; })); assert.ok(bad((i, l) => l.items.push(i))); assert.ok(bad((i) => { i.source = 'zzz'; })); assert.ok(bad((i, l) => { l.items = l.items.filter((x) => x.topic !== 'design'); }));
 });
 test('kiểm link bộ bền vững hằng tuần', async () => {
-  const r = await checkEvergreen(cfg, net({ 'https://e.test/design/2': { status: 404 } }).client);
-  assert.deepEqual(r, { checked: 23, dead: [{ url: 'https://e.test/design/2', error: 'http' }] });
+  const r = await checkEvergreen(cfg, net({ 'https://e.test/design/2': { status: 404 }, 'https://e.test/design/3': { status: 502 } }).client);
+  assert.deepEqual(r, { checked: 23, dead: [{ url: 'https://e.test/design/2', error: 'http 404' }], blocked: [{ url: 'https://e.test/design/3', error: 'http 502' }] });
+  const all = await checkEvergreen(cfg, net({ 'https://e.test/robots.txt': { status: 429 } }).client);
+  assert.equal(all.dead.length, 0); assert.equal(all.blocked.length, 23, 'nguồn chặn không bị tính là link hỏng');
 });
 test('link chuẩn hoá và id ổn định', () => {
   assert.equal(canonicalUrl('https://A.test/x?b=2&a=1&fbclid=9#s'), 'https://a.test/x?a=1&b=2#s'); assert.equal(itemId('https://a.test/x/'), itemId('https://a.test/x'));

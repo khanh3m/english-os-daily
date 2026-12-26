@@ -72,15 +72,18 @@ export async function collect(cfg, client, now) {
   return { items: [...found.values()], report };
 }
 
+/** 'dead': trang trả lời là không có. 'blocked': nguồn chặn, quá tải hoặc lỗi mạng — chưa kết luận được về link. */
+const isBlocked = (e) => ['host_stopped', 'busy', 'network', 'timeout'].includes(e.code) || (e.code === 'http' && /^5/.test(e.message));
 export async function linkAlive(item, source, client) {
-  try { await client.get(item.url, source, { headOnly: true }); return null; } catch (e) { return e.code || 'network'; }
+  try { await client.get(item.url, source, { headOnly: true }); return null; } catch (e) { return { error: e.code === 'http' ? `http ${e.message}` : e.code, blocked: isBlocked(e) }; }
 }
 
 /** Kiểm toàn bộ bộ bền vững (chạy hằng tuần). Trả các link không mở được. */
 export async function checkEvergreen(cfg, client) {
   const src = new Map(approved(cfg).map((s) => [s.id, s]));
-  const r = await Promise.all(cfg.evergreen.filter((e) => src.has(e.source)).map(async (e) => ({ url: e.url, error: await linkAlive(e, src.get(e.source), client) })));
-  return { checked: r.length, dead: r.filter((x) => x.error) };
+  const r = await Promise.all(cfg.evergreen.filter((e) => src.has(e.source)).map(async (e) => ({ url: e.url, ...await linkAlive(e, src.get(e.source), client) })));
+  const pick = (b) => r.filter((x) => x.error && x.blocked === b).map(({ url, error }) => ({ url, error }));
+  return { checked: r.length, dead: pick(false), blocked: pick(true) };
 }
 
 /** @param history danh sách các ngày trước (đã đọc từ đĩa), dùng để không lặp. */
@@ -89,7 +92,7 @@ export async function buildList(cfg, client, now, history = []) {
   const { rules } = cfg, src = new Map(approved(cfg).map((s) => [s.id, s])), date = vnDate(now);
   const lastUsed = new Map();
   for (const l of history) for (const i of l.items) if (l.date < date && (lastUsed.get(i.id) || '') < l.date) lastUsed.set(i.id, l.date);
-  report.deadLinks = []; report.topics = {};
+  report.deadLinks = []; report.blockedLinks = []; report.topics = {};
   const chosen = [];
   const take = async (pool, max, cap = Infinity) => {
     const got = [], per = {}, skipped = [];
@@ -97,7 +100,7 @@ export async function buildList(cfg, client, now, history = []) {
       if (got.length >= max) break;
       if ((per[it.source] || 0) >= cap) { skipped.push(it); continue; }
       const err = await linkAlive(it, src.get(it.source), client);
-      if (err) { report.deadLinks.push({ url: it.url, error: err }); continue; }
+      if (err) { report[err.blocked ? 'blockedLinks' : 'deadLinks'].push({ url: it.url, error: err.error }); continue; }
       per[it.source] = (per[it.source] || 0) + 1; got.push(it);
     }
     return { got, skipped };

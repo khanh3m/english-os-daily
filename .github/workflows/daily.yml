@@ -5,7 +5,13 @@ on:
   #   - cron: '17 12 * * *' # 19:17 giờ Việt Nam — lượt chính
   #   - cron: '47 13 * * *' # 20:47 — dự phòng, tự bỏ qua nếu hôm nay đã có danh sách
   #   - cron: '23 3 * * 0'  # Chủ nhật 10:23 — kiểm link bộ bền vững
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      job:
+        description: Phần muốn chạy
+        type: choice
+        options: [build, links]
+        default: build
 permissions:
   contents: write # chỉ kho này; không dùng secret nào khác
 concurrency:
@@ -13,12 +19,12 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    if: github.event.schedule != '23 3 * * 0'
+    if: github.event.schedule != '23 3 * * 0' && inputs.job != 'links'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4 # WP1b: ghim theo mã commit
-      - uses: actions/setup-node@v4 # WP1b: ghim theo mã commit
+      - uses: actions/checkout@v5 # WP1b: ghim theo mã commit
+      - uses: actions/setup-node@v5 # WP1b: ghim theo mã commit
         with: { node-version: 22 }
       - run: npm test
       - run: npm run check
@@ -34,11 +40,11 @@ jobs:
           git commit -m "data: danh sách $(TZ=Asia/Ho_Chi_Minh date +%F)"
           git push
   links:
-    if: github.event.schedule == '23 3 * * 0'
+    if: github.event.schedule == '23 3 * * 0' || inputs.job == 'links'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - run: npm run links
