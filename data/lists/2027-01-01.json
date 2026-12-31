@@ -1,0 +1,653 @@
+{
+ "schemaVersion": 1,
+ "date": "2027-01-01",
+ "generatedAt": "2026-12-31T19:56:12.376Z",
+ "items": [
+  {
+   "id": "4831e9f76d18d546",
+   "kind": "article",
+   "topic": "economy",
+   "title": "New year, new business? Why 2027’s best opportunity might be saving a local venture",
+   "url": "https://theconversation.com/new-year-new-business-why-2027s-best-opportunity-might-be-saving-a-local-venture-298355",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-31T19:09:13.000Z",
+   "language": "en",
+   "words": 984,
+   "grade": 10.7,
+   "level": "medium",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 984
+    },
+    "20": {
+     "fit": "full",
+     "words": 984
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "eed0f96c23cddb20",
+   "kind": "article",
+   "topic": "economy",
+   "title": "A century ago, Keynes was fascinated by ancient currencies. But he never published",
+   "url": "https://theconversation.com/a-century-ago-keynes-was-fascinated-by-ancient-currencies-but-he-never-published-287582",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-29T18:38:49.000Z",
+   "language": "en",
+   "words": 772,
+   "grade": 10.4,
+   "level": "medium",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 772
+    },
+    "20": {
+     "fit": "full",
+     "words": 772
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "fea50eb484409ff8",
+   "kind": "article",
+   "topic": "economy",
+   "title": "How climate change is complicating lending to some of the world’s poorest",
+   "url": "https://theconversation.com/how-climate-change-is-complicating-lending-to-some-of-the-worlds-poorest-294563",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-29T18:37:59.000Z",
+   "language": "en",
+   "words": 924,
+   "grade": 11.4,
+   "level": "hard",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 924
+    },
+    "20": {
+     "fit": "full",
+     "words": 924
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "50dd9c0c8210964b",
+   "kind": "article",
+   "topic": "technology",
+   "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+   "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+   "source": "mit-news",
+   "sourceName": "MIT News",
+   "license": "MIT News — RSS để phân phối; đăng lại phải ghi nguồn theo mẫu",
+   "publishedAt": "2026-12-31T16:00:00.000Z",
+   "language": "en",
+   "words": 1169,
+   "grade": 13.6,
+   "level": "hard",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 1169
+    },
+    "20": {
+     "fit": "full",
+     "words": 1169
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "7a8f06713957d3bc",
+   "kind": "article",
+   "topic": "marketing",
+   "title": "Bots are writing 5-star reviews. Here’s how to spot the fakes",
+   "url": "https://theconversation.com/bots-are-writing-5-star-reviews-heres-how-to-spot-the-fakes-297637",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-28T18:42:40.000Z",
+   "language": "en",
+   "words": 753,
+   "grade": 9.3,
+   "level": "medium",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 753
+    },
+    "20": {
+     "fit": "full",
+     "words": 753
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "afdd2ecc44fb7e29",
+   "kind": "article",
+   "topic": "marketing",
+   "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
+   "url": "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-16T13:43:40.000Z",
+   "language": "en",
+   "words": 1199,
+   "grade": 11.8,
+   "level": "hard",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 1199
+    },
+    "20": {
+     "fit": "full",
+     "words": 1199
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "8c08bf7094723345",
+   "kind": "article",
+   "topic": "marketing",
+   "title": "AI agents can now do our Christmas shopping. But can we trust them?",
+   "url": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-15T17:11:44.000Z",
+   "language": "en",
+   "words": 937,
+   "grade": 11.6,
+   "level": "hard",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 937
+    },
+    "20": {
+     "fit": "full",
+     "words": 937
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "f0cbadb459a8ac30",
+   "kind": "article",
+   "topic": "science",
+   "title": "Why some people think a Brazilian made the first powered flight instead of the Wright brothers",
+   "url": "https://theconversation.com/why-some-people-think-a-brazilian-made-the-first-powered-flight-instead-of-the-wright-brothers-298620",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-31T10:21:40.000Z",
+   "language": "en",
+   "words": 812,
+   "grade": 9.5,
+   "level": "medium",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 812
+    },
+    "20": {
+     "fit": "full",
+     "words": 812
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "d5d8e5436f5d0c87",
+   "kind": "article",
+   "topic": "science",
+   "title": "How some animals use a natural ‘antifreeze’ to survive the bitter cold",
+   "url": "https://theconversation.com/how-some-animals-use-a-natural-antifreeze-to-survive-the-bitter-cold-298883",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-31T10:21:08.000Z",
+   "language": "en",
+   "words": 726,
+   "grade": 11.9,
+   "level": "hard",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 726
+    },
+    "20": {
+     "fit": "full",
+     "words": 726
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "36639870be45cb11",
+   "kind": "article",
+   "topic": "science",
+   "title": "Are you cheering them on or driving them crazy? How to support someone’s goals without becoming the person they avoid",
+   "url": "https://theconversation.com/are-you-cheering-them-on-or-driving-them-crazy-how-to-support-someones-goals-without-becoming-the-person-they-avoid-297476",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-30T14:15:27.000Z",
+   "language": "en",
+   "words": 1085,
+   "grade": 7.6,
+   "level": "medium",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 1085
+    },
+    "20": {
+     "fit": "full",
+     "words": 1085
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "6ac80610229142d6",
+   "kind": "article",
+   "topic": "finance",
+   "title": "Study: Raising flood insurance subsidies for homeowners would save the government money",
+   "url": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222",
+   "source": "mit-news",
+   "sourceName": "MIT News",
+   "license": "MIT News — RSS để phân phối; đăng lại phải ghi nguồn theo mẫu",
+   "publishedAt": "2026-12-22T05:00:00.000Z",
+   "language": "en",
+   "words": 1451,
+   "grade": 11.8,
+   "level": "hard",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "part",
+     "words": 1200
+    },
+    "20": {
+     "fit": "full",
+     "words": 1451
+    }
+   },
+   "bestMode": 20,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "2bf2685773fe27fb",
+   "kind": "article",
+   "topic": "finance",
+   "title": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
+   "url": "https://theconversation.com/how-the-federal-reserves-rate-hike-will-affect-your-borrowing-from-credit-cards-to-mortgages-298674",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-09T19:32:36.000Z",
+   "language": "en",
+   "words": 1148,
+   "grade": 10.2,
+   "level": "medium",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 1148
+    },
+    "20": {
+     "fit": "full",
+     "words": 1148
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "0dc6780806e8f019",
+   "kind": "article",
+   "topic": "finance",
+   "title": "US stock markets are moving towards around-the-clock trading. Is that a good thing?",
+   "url": "https://theconversation.com/us-stock-markets-are-moving-towards-around-the-clock-trading-is-that-a-good-thing-298446",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-08T03:21:12.000Z",
+   "language": "en",
+   "words": 809,
+   "grade": 11.9,
+   "level": "hard",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 809
+    },
+    "20": {
+     "fit": "full",
+     "words": 809
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "18d5e399122a93f8",
+   "kind": "article",
+   "topic": "finance",
+   "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+   "url": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": "2026-12-01T23:22:32.000Z",
+   "language": "en",
+   "words": 847,
+   "grade": 10.9,
+   "level": "medium",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 847
+    },
+    "20": {
+     "fit": "full",
+     "words": 847
+    }
+   },
+   "bestMode": 10,
+   "evergreen": false,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "291925622ef3cab4",
+   "kind": "article",
+   "topic": "design",
+   "title": "An introduction to design",
+   "url": "https://digital.gov/resources/an-introduction-to-design",
+   "source": "digital-gov",
+   "sourceName": "Digital.gov",
+   "license": "Phần lớn không có bản quyền",
+   "publishedAt": null,
+   "language": "en",
+   "words": 478,
+   "grade": 11.8,
+   "level": "hard",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "full",
+     "words": 478
+    },
+    "10": {
+     "fit": "full",
+     "words": 478
+    },
+    "20": {
+     "fit": "full",
+     "words": 478
+    }
+   },
+   "bestMode": 5,
+   "evergreen": true,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "2b366d6c5f9696ce",
+   "kind": "article",
+   "topic": "design",
+   "title": "It’s not you – some typefaces feel different",
+   "url": "https://theconversation.com/its-not-you-some-typefaces-feel-different-270192",
+   "source": "the-conversation",
+   "sourceName": "The Conversation",
+   "license": "CC BY-ND",
+   "publishedAt": null,
+   "language": "en",
+   "words": 998,
+   "grade": 10.6,
+   "level": "medium",
+   "durationSec": null,
+   "hasTranscript": null,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "words": 600
+    },
+    "10": {
+     "fit": "full",
+     "words": 998
+    },
+    "20": {
+     "fit": "full",
+     "words": 998
+    }
+   },
+   "bestMode": 10,
+   "evergreen": true,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "0cccd3504c4ba2ce",
+   "kind": "audio",
+   "topic": null,
+   "title": "Sometimes We 'Spread Ourself Too Thin'",
+   "url": "https://learningenglish.voanews.com/a/sometimes-we-spread-ourself-too-thin-/7940837.html",
+   "source": "voa-learning-english",
+   "sourceName": "VOA Learning English",
+   "license": "Phạm vi công cộng (phần do VOA tự làm)",
+   "publishedAt": null,
+   "language": "en",
+   "words": 441,
+   "grade": 5.3,
+   "level": "easy",
+   "durationSec": 209,
+   "hasTranscript": true,
+   "modes": {
+    "5": {
+     "fit": "full",
+     "seconds": 209
+    },
+    "10": {
+     "fit": "full",
+     "seconds": 209
+    },
+    "20": {
+     "fit": "full",
+     "seconds": 209
+    }
+   },
+   "bestMode": 5,
+   "evergreen": true,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "2fcbe92d4855f895",
+   "kind": "audio",
+   "topic": null,
+   "title": "The Importance of Being ‘Dialed In’",
+   "url": "https://learningenglish.voanews.com/a/the-importance-of-being-dialed-in-/7979814.html",
+   "source": "voa-learning-english",
+   "sourceName": "VOA Learning English",
+   "license": "Phạm vi công cộng (phần do VOA tự làm)",
+   "publishedAt": null,
+   "language": "en",
+   "words": 559,
+   "grade": 7.4,
+   "level": "medium",
+   "durationSec": 241,
+   "hasTranscript": true,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "seconds": 240
+    },
+    "10": {
+     "fit": "full",
+     "seconds": 241
+    },
+    "20": {
+     "fit": "full",
+     "seconds": 241
+    }
+   },
+   "bestMode": 10,
+   "evergreen": true,
+   "expiresAt": "2027-01-31"
+  },
+  {
+   "id": "0c385fb4a02c419c",
+   "kind": "audio",
+   "topic": null,
+   "title": "Episode 186: Supercomputing",
+   "url": "https://www.nasa.gov/podcasts/small-steps-giant-leaps/episode-186-supercomputing/",
+   "source": "nasa",
+   "sourceName": "NASA",
+   "license": "Nhìn chung không có bản quyền tại Mỹ",
+   "publishedAt": null,
+   "language": "en",
+   "words": 2824,
+   "grade": 10.7,
+   "level": "hard",
+   "durationSec": 1031,
+   "hasTranscript": true,
+   "modes": {
+    "5": {
+     "fit": "part",
+     "seconds": 240
+    },
+    "10": {
+     "fit": "part",
+     "seconds": 480
+    },
+    "20": {
+     "fit": "part",
+     "seconds": 960
+    }
+   },
+   "bestMode": null,
+   "evergreen": true,
+   "expiresAt": "2027-01-31"
+  }
+ ]
+}
