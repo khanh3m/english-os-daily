@@ -1,0 +1,216 @@
+{
+ "status": "rejected",
+ "trigger": "schedule",
+ "date": "2027-01-02",
+ "startedAt": "2027-01-01T19:56:49.277Z",
+ "purged": 0,
+ "warnings": [],
+ "errors": [
+  "chủ đề technology không có bài"
+ ],
+ "items": 14,
+ "feeds": [
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/topics/marketing-13/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 4
+  },
+  {
+   "source": "global-voices",
+   "url": "https://globalvoices.org/-/topics/economics-business/feed/",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "host_stopped: không đọc được robots.txt (network)"
+  },
+  {
+   "source": "our-world-in-data",
+   "url": "https://ourworldindata.org/atom.xml",
+   "ok": true,
+   "items": 10,
+   "kept": 0
+  },
+  {
+   "source": "mit-news",
+   "url": "https://news.mit.edu/rss/topic/economics",
+   "ok": true,
+   "items": 44,
+   "kept": 0
+  },
+  {
+   "source": "nasa",
+   "url": "https://www.nasa.gov/technology/feed/",
+   "ok": true,
+   "items": 10,
+   "kept": 0
+  },
+  {
+   "source": "nist",
+   "url": "https://www.nist.gov/blogs/taking-measure/rss.xml",
+   "ok": true,
+   "items": 40,
+   "kept": 0
+  },
+  {
+   "source": "mit-news",
+   "url": "https://news.mit.edu/rss/research",
+   "ok": true,
+   "items": 50,
+   "kept": 2
+  },
+  {
+   "source": "our-world-in-data",
+   "url": "https://ourworldindata.org/atom-data-insights.xml",
+   "ok": true,
+   "items": 20,
+   "kept": 0
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/topics/advertising-738/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 2
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/topics/consumers-632/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 5
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/topics/finance-433/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 2
+  },
+  {
+   "source": "global-voices",
+   "url": "https://globalvoices.org/-/topics/technology/feed/",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "host_stopped: không đọc được robots.txt (network)"
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/topics/stock-markets-13552/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 1
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/topics/financial-markets-621/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 2
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/topics/fonts-7579/articles.atom",
+   "ok": true,
+   "items": 12,
+   "kept": 1
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/us/business/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 3
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/uk/business/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 1
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/au/business/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 9
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/us/technology/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 5
+  },
+  {
+   "source": "the-conversation",
+   "url": "https://theconversation.com/uk/technology/articles.atom",
+   "ok": true,
+   "items": 25,
+   "kept": 3
+  }
+ ],
+ "rejected": {
+  "too_old": 410,
+  "excluded": 4,
+  "domain": 3,
+  "blocked": 4
+ },
+ "duplicates": 12,
+ "deadLinks": [],
+ "blockedLinks": [],
+ "topics": {
+  "technology": {
+   "candidates": 0,
+   "news": 0,
+   "evergreen": 0
+  },
+  "finance": {
+   "candidates": 0,
+   "news": 0,
+   "evergreen": 2
+  },
+  "economy": {
+   "candidates": 2,
+   "news": 2,
+   "evergreen": 0
+  },
+  "marketing": {
+   "candidates": 1,
+   "news": 1,
+   "evergreen": 1
+  },
+  "design": {
+   "candidates": 0,
+   "news": 0,
+   "evergreen": 2
+  },
+  "science": {
+   "candidates": 4,
+   "news": 3,
+   "evergreen": 0
+  },
+  "listening": {
+   "evergreen": 3
+  }
+ },
+ "quick": 2,
+ "requests": {
+  "requests": 41,
+  "bytes": 5202710,
+  "byHost": {
+   "theconversation.com": 20,
+   "globalvoices.org": 1,
+   "ourworldindata.org": 3,
+   "news.mit.edu": 3,
+   "www.nasa.gov": 3,
+   "www.nist.gov": 2,
+   "www.federalreserve.gov": 3,
+   "digital.gov": 3,
+   "learningenglish.voanews.com": 3
+  }
+ }
+}
